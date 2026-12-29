@@ -17,7 +17,7 @@
 - 💬 Ask me about Ruby, Ruby on Rails, REST APIs, PostgreSQL, Stripe integration, and backend development.
 - 📂 Explore my projects: [GitHub](https://github.com/Ankita2603)
 - 📫 Reach me: nandanwarankita26@gmail.com
-- 📄 [View my Resume](https://drive.google.com/file/d/1e5qQCySMnFY7u7QnCF4kq_dj8MvOts2y/view)
+- 📄 [View my Resume](https://drive.google.com/file/d/17yL6nahjEGGm0aLCf1aX1XMyKeTA70sj/view)
 
 ### 🛠️ Languages and Technologies
 
